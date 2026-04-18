@@ -23,7 +23,7 @@ labyMod {
     addonInfo {
         namespace = "tnttimers"
         displayName = "TNT Timer"
-        author = "maghribia"
+        author = "oumai"
         description = "Client-side fuse timer above primed TNT."
         minecraftVersion = "*"
         version = rootProject.version.toString()
